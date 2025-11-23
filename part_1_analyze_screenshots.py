@@ -3,9 +3,9 @@
 import os
 import sys
 import json
+import base64
 from pathlib import Path
-from google import genai
-from google.genai import types
+from openai import OpenAI
 from dotenv import load_dotenv
 
 load_dotenv()
@@ -36,20 +36,52 @@ For "presentation_context":
 Return ONLY the JSON.
 """
 
-def analyze_screenshot(image_path, client):
+def analyze_screenshot(image_path, client, previous_result=None):
+    ext = os.path.splitext(str(image_path))[-1].lower()
+    # Default to png if not detected
+    if ext in ['.jpg', '.jpeg']:
+        mime_type = 'image/jpeg'
+    else:
+        mime_type = 'image/png'
+
     with open(image_path, 'rb') as f:
         image_bytes = f.read()
+        image_data = base64.standard_b64encode(image_bytes).decode("utf-8")
 
-    response = client.models.generate_content(
-        model='gemini-2.5-flash',
-        contents=[
-            types.Part.from_bytes(data=image_bytes, mime_type='image/jpeg'),
-            PROMPT
-        ]
+    # Add context from previous screenshot if available
+    context_prompt = PROMPT
+    if previous_result and previous_result.get("is_media") and previous_result.get("platform"):
+        context_prompt = f"""CONTEXT: The previous screenshot (10 seconds ago) was on {previous_result['platform']}.
+If this screenshot looks like it could be the same platform (e.g., fullscreen video with no UI), assume it's still {previous_result['platform']}.
+
+{PROMPT}"""
+
+    # Prepare message for OpenAI API
+    messages = [
+        {
+            "role": "user",
+            "content": [
+                {
+                    "type": "text",
+                    "text": context_prompt,
+                },
+                {
+                    "type": "image_url",
+                    "image_url": {
+                        "url": f"data:{mime_type};base64,{image_data}"
+                    }
+                }
+            ]
+        }
+    ]
+    response = client.chat.completions.create(
+        model="gpt-4o",
+        messages=messages,
+        max_tokens=1024
     )
 
-    # Extract JSON from response (remove markdown code blocks if present)
-    text = response.text.strip()
+    # Extract JSON from response (remove markdown code fences if present)
+    text = response.choices[0].message.content.strip()
     if text.startswith('```json'):
         text = text[7:]
     if text.startswith('```'):
@@ -68,21 +100,23 @@ def main():
     output_folder = Path(sys.argv[2])
     output_folder.mkdir(parents=True, exist_ok=True)
 
-    client = genai.Client()
+    client = OpenAI()
 
     image_extensions = {'.png', '.jpg', '.jpeg'}
-    screenshots = [f for f in input_folder.iterdir() if f.suffix.lower() in image_extensions]
+    screenshots = sorted([f for f in input_folder.iterdir() if f.suffix.lower() in image_extensions])
 
+    previous_result = None
     for screenshot in screenshots:
         try:
             print(f"Processing {screenshot.name}...")
-            result = analyze_screenshot(screenshot, client)
+            result = analyze_screenshot(screenshot, client, previous_result)
 
             output_path = output_folder / f"{screenshot.stem}.json"
             with open(output_path, 'w') as f:
                 json.dump(result, f, indent=2)
 
             print(f"  ✓ Saved to {output_path}")
+            previous_result = result
         except Exception as e:
             print(f"  ✗ Error: {e}")
 

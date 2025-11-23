@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Media Diet Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="font-family: Arial; max-width: 1200px; margin: 40px auto; padding: 20px;">
+    <h1>Media Diet Report</h1>
+    <p>Total time: 1.0 minutes</p>
+
+    <h2>Platform Distribution</h2>
+    <canvas id="platformChart" width="400" height="200"></canvas>
+
+    <h2>Top Topics</h2>
+    <canvas id="topicChart" width="400" height="200"></canvas>
+
+    <h2>Highlights</h2>
+    <div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>twitter</strong> - post
+            <br>By: Destiny | Steven Bonnell II
+            <p>When can we kick all of the failed comedian guys out of politics so we can go back to having serious conversations?</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>twitter</strong> - post
+            <br>By: Dave Smith
+            <p>This is fucking wild. I’m hoping this isn’t true but if it is, they should know that taking out Candace Owens will turn all of us into Candace Owens.</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>twitter</strong> - post
+            <br>By: Alexia Jolicoeur-Martineau
+            <p>We are still extremely far away from AGI. This means that there is still lots of research to be done to figure out how to design such a system. Don't overfocus too much LLMs, you'll lose the big pictu...</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            <br>By: Warfronts
+            <p>Ukraine's Corruption Crisis.</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            <br>By: Species | Documenting AGI
+            <p>How, Exactly, AI Will Take Your Job: A Realistic Scenario</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            <br>By: The Rubin Report
+            <p>Sam Harris Discusses His Ben Affleck Debate on Real Time with Bill Maher</p>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>the guardian</strong> - article
+            <br>By: Edward Helmore
+            <p>Politicians shocked by Marjorie Taylor Greene's surprise resignation announcement</p>
+        </div>
+
+    </div>
+
+    <script>
+
+        new Chart(document.getElementById('platformChart'), {
+            type: 'pie',
+            data: {
+                labels: ["twitter", "youtube", "the guardian"],
+                datasets: [{
+                    data: [0.3333333333333333, 0.5, 0.16666666666666666],
+                    backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    legend: { position: 'right' }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('topicChart'), {
+            type: 'bar',
+            data: {
+                labels: ["politics", "Politics", "Artificial Intelligence", "technology"],
+                datasets: [{
+                    label: 'Mentions',
+                    data: [3, 2, 1, 1],
+                    backgroundColor: '#36A2EB'
+                }]
+            },
+            options: {
+                responsive: false,
+                indexAxis: 'y',
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

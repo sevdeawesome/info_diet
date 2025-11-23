@@ -13,7 +13,7 @@ def main():
 
     platform_data = defaultdict(lambda: {"seconds": 0, "content_items": [], "seen": set()})
 
-    json_files = list(input_folder.glob("*.json"))
+    json_files = sorted(input_folder.glob("*.json"), key=lambda x: x.stem)
 
     for json_file in json_files:
         try:
@@ -28,12 +28,15 @@ def main():
         platform = data.get("platform") or "unknown"
         platform_data[platform]["seconds"] += 10
 
+        timestamp = json_file.stem  # The filename is the timestamp
+
         for item in data.get("content_items", []):
             # Create a unique key based on author and content
             key = (item.get("author"), item.get("content"))
             if key not in platform_data[platform]["seen"]:
                 platform_data[platform]["seen"].add(key)
-                platform_data[platform]["content_items"].append(item)
+                item_with_timestamp = {**item, "timestamp": timestamp}
+                platform_data[platform]["content_items"].append(item_with_timestamp)
 
     # Remove 'seen' set before saving (not JSON serializable)
     output = {

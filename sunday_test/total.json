@@ -1,0 +1,82 @@
+{
+  "total_media_seconds": 10,
+  "platforms": {
+    "twitter": {
+      "seconds": 10,
+      "content_items": [
+        {
+          "author": "Destiny | Steven Bonnell II",
+          "content_type": "post",
+          "content": "When can we kick all of the failed comedian guys out of politics so we can go back to having serious conversations? \ud83d\ude14",
+          "topic": "Politics",
+          "content_perspective": "Critical of comedians in politics; expresses frustration with the current political discourse.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Dave Smith",
+          "content_type": "post",
+          "content": "This is fucking wild. I'm hoping this isn't true but if it is, they should know that taking out Candace Owens will turn all of us into Candace Owens. x.com/realcandaceo/s...",
+          "topic": "Politics, Candace Owens",
+          "content_perspective": "Expresses disbelief and concern about the potential consequences of targeting Candace Owens, implying a warning against political suppression.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Alexia Jolicoeur-Martineau",
+          "content_type": "post",
+          "content": "We are still extremely far away from AGI. This means that there is still lots research to be done to figure out how to design such a system. Don't overfocus too much LLMs, you'll lose the big picture.",
+          "topic": "Artificial Intelligence (AI), AGI, LLMs",
+          "content_perspective": "Advocates for broader AI research beyond LLMs and emphasizes the long road to AGI, suggesting a cautious and critical view of current AI hype.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Elon Musk",
+          "content_type": "post",
+          "content": "Please provide examples where @Grok needs to improve in replies.",
+          "topic": "AI, Grok, Product Feedback",
+          "content_perspective": "Soliciting user feedback for improving Grok, indicating a development-focused and receptive stance.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Anthropic",
+          "content_type": "post",
+          "content": "New Anthropic res Natural emergent misalignment from",
+          "topic": "AI, Anthropic Research",
+          "content_perspective": "Announcing new research, likely highlighting their advancements or findings in AI.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "UAB Football Player Stabs Two Teammates Before Home Game",
+          "topic": "Sports, Crime",
+          "content_perspective": "Neutral factual reporting of a news event.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "Marjorie Taylor Greene Announces Resignation from Congress in January 2026",
+          "topic": "Politics, US Congress",
+          "content_perspective": "Neutral factual reporting of a political announcement.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        },
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "Chris Paul to Retire After 2025-26 Season",
+          "topic": "Sports, NBA",
+          "content_perspective": "Neutral factual reporting of a sports announcement.",
+          "presentation_context": "neutral display",
+          "timestamp": "1732291200"
+        }
+      ]
+    }
+  }
+}

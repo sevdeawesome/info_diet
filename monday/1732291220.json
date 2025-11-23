@@ -1,0 +1,30 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": "Warfronts",
+      "content_type": "video",
+      "content": "Ukraine's Corruption Crisis.",
+      "topic": "politics",
+      "content_perspective": null,
+      "presentation_context": "neutral display"
+    },
+    {
+      "author": "Species | Documenting AGI",
+      "content_type": "video",
+      "content": "How, Exactly, AI Will Take Your Job: A Realistic Scenario",
+      "topic": "technology",
+      "content_perspective": null,
+      "presentation_context": "neutral display"
+    },
+    {
+      "author": "The Rubin Report",
+      "content_type": "video",
+      "content": "Sam Harris Discusses His Ben Affleck Debate on Real Time with Bill Maher",
+      "topic": "politics",
+      "content_perspective": null,
+      "presentation_context": "neutral display"
+    }
+  ]
+}
