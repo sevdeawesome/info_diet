@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": "The Rubin Report",
+      "content_type": "video",
+      "content": "Sam Harris Discusses His Ben Affleck Debate on Real Time with Bill Maher",
+      "topic": "Debate/Discussion",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

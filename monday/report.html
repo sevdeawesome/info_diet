@@ -12,7 +12,7 @@
     <h2>Platform Distribution</h2>
     <canvas id="platformChart" width="400" height="200"></canvas>
 
-    <h2>Top Topics</h2>
+    <h2>Top Topics (by time spent)</h2>
     <canvas id="topicChart" width="400" height="200"></canvas>
 
     <h2>Highlights</h2>
@@ -84,10 +84,10 @@
         new Chart(document.getElementById('topicChart'), {
             type: 'bar',
             data: {
-                labels: ["politics", "Politics", "Artificial Intelligence", "technology"],
+                labels: ["politics", "artificial intelligence", "technology"],
                 datasets: [{
-                    label: 'Mentions',
-                    data: [3, 2, 1, 1],
+                    label: 'Seconds',
+                    data: [20.0, 5.0, 5.0],
                     backgroundColor: '#36A2EB'
                 }]
             },

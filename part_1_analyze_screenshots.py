@@ -23,7 +23,10 @@ You are a content consumption tracker. Analyze this screenshot and return ONLY v
       "content": "xyz", #The content of the tweet (in words), or News article title + or first few sentences
       "topic": "string or null",
       "content_perspective": "string or null",  // what stance does THIS specific content express
-      "presentation_context": "string or null"  // "quoted for mockery", "ratio'd", "negative quote tweet", "approving share", "neutral display", etc.
+      "presentation_context": "string or null",  // "quoted for mockery", "ratio'd", "negative quote tweet", "approving share", "neutral display", etc.
+      "content_sentiment": number,  // VALUE IN (-100, 100). -100: very negative, 0: neutral, 100: very positive
+      "content_beneficiary": "string or null",  // who benefits from this content? E.g. "State actors, companies, lobbying organizations, political parties, etc."
+      "foreign_interference": "string or null"  // what elements of the content indicate potential foreign information operations? Refer to the US Government Accountability Office definition. null if none detected.
     }
   ]
 }

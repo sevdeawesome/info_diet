@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": "dave rubin",
+      "content_type": "video",
+      "content": "dave rubin",
+      "topic": null,
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

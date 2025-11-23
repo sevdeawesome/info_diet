@@ -15,20 +15,37 @@ def main():
         data = json.load(f)
 
     # Calculate platform distribution
-    platform_data = []
-    all_topics = []
+    platform_time = Counter()
+    topic_time = Counter()
+    topic_mentions = Counter()
     highlights = []
 
     for platform, info in data["platforms"].items():
-        platform_data.append({
-            "name": platform,
-            "minutes": info["seconds"] / 60
-        })
+        platform_time[platform] = info["seconds"] / 60
 
-        # Collect topics
+        # Track timestamps to attribute time to topics
+        timestamp_topics = {}
         for item in info["content_items"]:
+            timestamp = item.get("timestamp")
             if item.get("topic"):
-                all_topics.append(item["topic"])
+                topics = [t.strip().lower() for t in item["topic"].split(",")]
+
+                # Count mentions
+                for topic in topics:
+                    topic_mentions[topic] += 1
+
+                # Track topics per timestamp for time attribution
+                if timestamp:
+                    if timestamp not in timestamp_topics:
+                        timestamp_topics[timestamp] = []
+                    timestamp_topics[timestamp].extend(topics)
+
+        # Attribute 10 seconds per timestamp to each topic mentioned
+        for timestamp, topics in timestamp_topics.items():
+            unique_topics = set(topics)
+            time_per_topic = 10 / len(unique_topics)
+            for topic in unique_topics:
+                topic_time[topic] += time_per_topic
 
         # Get highlights (first 3 items per platform)
         for item in info["content_items"][:3]:
@@ -36,12 +53,14 @@ def main():
                 "platform": platform,
                 "author": item.get("author", "Unknown"),
                 "content": item.get("content", ""),
-                "type": item.get("content_type", "")
+                "type": item.get("content_type", ""),
+                "sentiment": item.get("content_sentiment", 0),
+                "beneficiary": item.get("content_beneficiary", ""),
+                "foreign_interference": item.get("foreign_interference", "")
             })
 
-    # Topic distribution
-    topic_counter = Counter(all_topics)
-    topic_data = [{"name": topic, "count": count} for topic, count in topic_counter.most_common(10)]
+    # Topic distribution by time
+    topic_data = [{"name": topic, "seconds": seconds} for topic, seconds in topic_time.most_common(10)]
 
     # Generate HTML
     html = f"""<!DOCTYPE html>
@@ -58,19 +77,30 @@ def main():
     <h2>Platform Distribution</h2>
     <canvas id="platformChart" width="400" height="200"></canvas>
 
-    <h2>Top Topics</h2>
+    <h2>Top Topics (by time spent)</h2>
     <canvas id="topicChart" width="400" height="200"></canvas>
 
     <h2>Highlights</h2>
     <div>
 """
 
-    for highlight in highlights:
+    for i, highlight in enumerate(highlights):
+        sentiment = highlight.get('sentiment', 0)
+        beneficiary = highlight.get('beneficiary', '')
+        foreign = highlight.get('foreign_interference', '')
+
+        sentiment_color = '#28a745' if sentiment > 20 else ('#dc3545' if sentiment < -20 else '#6c757d')
+
         html += f"""
         <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
             <strong>{highlight['platform']}</strong> - {highlight['type']}
             {f"<br>By: {highlight['author']}" if highlight['author'] else ""}
             <p>{highlight['content'][:200]}{'...' if len(highlight['content']) > 200 else ''}</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: {sentiment_color}; font-weight: bold;">{sentiment}</span>
+                {f" | Beneficiary: {beneficiary}" if beneficiary else ""}
+                {f" | <span style='color: #d9534f;'>⚠ Foreign interference indicators: {foreign}</span>" if foreign else ""}
+            </small>
         </div>
 """
 
@@ -104,8 +134,8 @@ def main():
             data: {{
                 labels: {json.dumps([t['name'][:30] for t in topic_data])},
                 datasets: [{{
-                    label: 'Mentions',
-                    data: {json.dumps([t['count'] for t in topic_data])},
+                    label: 'Seconds',
+                    data: {json.dumps([t['seconds'] for t in topic_data])},
                     backgroundColor: '#36A2EB'
                 }}]
             }},

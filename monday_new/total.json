@@ -1,0 +1,116 @@
+{
+  "total_media_seconds": 60,
+  "platforms": {
+    "x": {
+      "seconds": 20,
+      "content_items": [
+        {
+          "author": "Destiny | Steven Bonnell II",
+          "content_type": "post",
+          "content": "When can we kick all of the failed comedian guys out of politics so we can go back to having serious conversations?",
+          "topic": "politics",
+          "content_perspective": "critical",
+          "presentation_context": "neutral display",
+          "content_sentiment": -30,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Dave Smith",
+          "content_type": "post",
+          "content": "This is fucking wild. I\u2019m hoping this isn\u2019t true but if it is, they should know that taking out Candace Owens will turn all of us into Candace Owens.",
+          "topic": "political commentary",
+          "content_perspective": "defensive",
+          "presentation_context": "neutral display",
+          "content_sentiment": -20,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291200"
+        },
+        {
+          "author": "Alexia Jolicoeur-Martineau",
+          "content_type": "post",
+          "content": "We are still extremely far away from AGI. This means that there is still lots of research to be done to figure out how to design such a system. Don't overfocus too much LLMs, you'll lose the big picture.",
+          "topic": "artificial general intelligence",
+          "content_perspective": "informative",
+          "presentation_context": "neutral display",
+          "content_sentiment": 20,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291200"
+        }
+      ]
+    },
+    "youtube": {
+      "seconds": 30,
+      "content_items": [
+        {
+          "author": "Warfronts",
+          "content_type": "video",
+          "content": "Ukraine's Corruption Crisis.",
+          "topic": "Ukraine",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291220"
+        },
+        {
+          "author": "Species | Documenting AGI",
+          "content_type": "video",
+          "content": "How, Exactly, AI Will Take Your Job: A Realistic Scenario",
+          "topic": "AI and jobs",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291220"
+        },
+        {
+          "author": "The Rubin Report",
+          "content_type": "video",
+          "content": "Sam Harris Discusses His Ben Affleck Debate on Real Time with Bill Maher",
+          "topic": "Debate",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291220"
+        },
+        {
+          "author": "dave rubin",
+          "content_type": "video",
+          "content": "dave rubin",
+          "topic": null,
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "1732291240"
+        }
+      ]
+    },
+    "the guardian": {
+      "seconds": 10,
+      "content_items": [
+        {
+          "author": "Edward Helmore",
+          "content_type": "article",
+          "content": "Politicians shocked by Marjorie Taylor Greene's surprise resignation announcement",
+          "topic": "politics",
+          "content_perspective": "neutral",
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": "political parties",
+          "foreign_interference": null,
+          "timestamp": "1732291250"
+        }
+      ]
+    }
+  }
+}

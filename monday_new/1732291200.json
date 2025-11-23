@@ -1,0 +1,39 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "Destiny | Steven Bonnell II",
+      "content_type": "post",
+      "content": "When can we kick all of the failed comedian guys out of politics so we can go back to having serious conversations?",
+      "topic": "politics",
+      "content_perspective": "critical",
+      "presentation_context": "neutral display",
+      "content_sentiment": -30,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": "Dave Smith",
+      "content_type": "post",
+      "content": "This is fucking wild. I\u2019m hoping this isn\u2019t true but if it is, they should know that taking out Candace Owens will turn all of us into Candace Owens.",
+      "topic": "political commentary",
+      "content_perspective": "defensive",
+      "presentation_context": "neutral display",
+      "content_sentiment": -20,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": "Alexia Jolicoeur-Martineau",
+      "content_type": "post",
+      "content": "We are still extremely far away from AGI. This means that there is still lots of research to be done to figure out how to design such a system. Don't overfocus too much LLMs, you'll lose the big picture.",
+      "topic": "artificial general intelligence",
+      "content_perspective": "informative",
+      "presentation_context": "neutral display",
+      "content_sentiment": 20,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}
