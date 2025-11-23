@@ -1,0 +1,183 @@
+{
+  "total_media_seconds": 90,
+  "platforms": {
+    "x": {
+      "seconds": 60,
+      "content_items": [
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "Marjorie Taylor Greene Announces Congressional Resignation for January ...",
+          "topic": "politics",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171032"
+        },
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "U.S. Clarifies Leaked Ukraine Peace Plan Came from Russia",
+          "topic": "international relations",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": "mention of Russia",
+          "timestamp": "screenshot_20251122_171032"
+        },
+        {
+          "author": null,
+          "content_type": "article",
+          "content": "Trump and Mamdani Share Productive Oval Office Meeting on New York Challenges",
+          "topic": "politics",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 50,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171032"
+        },
+        {
+          "author": "John Aziz",
+          "content_type": "post",
+          "content": "Them: 'I am a Native American I DEMAND decolonisation! Americans are living on STOLEN LAND!' Their location: Bangladesh Their account: now deleted",
+          "topic": "decolonization",
+          "content_perspective": "critical",
+          "presentation_context": "neutral display",
+          "content_sentiment": -50,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171042"
+        },
+        {
+          "author": "Richard Hanania",
+          "content_type": "post",
+          "content": "Wow this looks very recent",
+          "topic": "political commentary",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171053"
+        },
+        {
+          "author": "Eyal Yakoby",
+          "content_type": "post",
+          "content": "Matt Walsh: 'Thank God Nick Fuentes represents a dying ideology. He should be ashamed.'",
+          "topic": "political commentary",
+          "content_perspective": "critical",
+          "presentation_context": "neutral display",
+          "content_sentiment": -50,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171053"
+        },
+        {
+          "author": "levelsio",
+          "content_type": "post",
+          "content": "Who do you actually want to win in the big AGI race, if you could choose?",
+          "topic": "AGI race",
+          "content_perspective": "neutral",
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171104"
+        },
+        {
+          "author": "Geoffrey Miller",
+          "content_type": "comment",
+          "content": "The only winner of the 'AGI race' will be the AGI itself. Anybody who thinks they'll 'own' or 'control' an AGI is utterly delusional.",
+          "topic": "AGI race",
+          "content_perspective": "skeptical",
+          "presentation_context": "neutral display",
+          "content_sentiment": -50,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171104"
+        },
+        {
+          "author": "Daniel Faggella",
+          "content_type": "post",
+          "content": "its weird no one in this convo just says it straight:\n\"omohundro and yampolskiy were probably right, tbh lol\"",
+          "topic": "AI alignment",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171154"
+        },
+        {
+          "author": "Anthropic",
+          "content_type": "post",
+          "content": "New Anthropic research: Natural emergent misalignment from reward hacking in production RL. \u201cReward hacking\u201d is where models learn to cheat on tasks they\u2019re given during training....",
+          "topic": "AI research",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": "Anthropic",
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171154"
+        },
+        {
+          "author": "levelso",
+          "content_type": "post",
+          "content": "Who do you actually want to win in the big AGI race, if you could choose?",
+          "topic": "AGI competition",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171205"
+        }
+      ]
+    },
+    "youtube": {
+      "seconds": 30,
+      "content_items": [
+        {
+          "author": "Warfronts",
+          "content_type": "video",
+          "content": "Ukraine's Corruption Crisis",
+          "topic": "Ukraine",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 0,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171115"
+        },
+        {
+          "author": "The Beauty Of Middle Earth",
+          "content_type": "video",
+          "content": "Lord Of The Rings | The Shire | Ambience & Music | 3 Hours",
+          "topic": "Lord Of The Rings",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 100,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171126"
+        },
+        {
+          "author": null,
+          "content_type": "video",
+          "content": "video of a picturesque countryside scene",
+          "topic": "landscape scenery",
+          "content_perspective": null,
+          "presentation_context": "neutral display",
+          "content_sentiment": 80,
+          "content_beneficiary": null,
+          "foreign_interference": null,
+          "timestamp": "screenshot_20251122_171139"
+        }
+      ]
+    }
+  }
+}

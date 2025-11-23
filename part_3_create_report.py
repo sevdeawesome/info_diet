@@ -59,8 +59,11 @@ def main():
                 "foreign_interference": item.get("foreign_interference", "")
             })
 
-    # Topic distribution by time
+    # Topic distribution by time (top 10)
     topic_data = [{"name": topic, "seconds": seconds} for topic, seconds in topic_time.most_common(10)]
+
+    # Platform distribution (top 10)
+    platform_data = [{"name": platform, "minutes": minutes} for platform, minutes in platform_time.most_common(10)]
 
     # Generate HTML
     html = f"""<!DOCTYPE html>
@@ -74,11 +77,11 @@ def main():
     <h1>Media Diet Report</h1>
     <p>Total time: {data['total_media_seconds'] / 60:.1f} minutes</p>
 
-    <h2>Platform Distribution</h2>
-    <canvas id="platformChart" width="400" height="200"></canvas>
+    <h2>Platform Distribution (Top 10)</h2>
+    <canvas id="platformChart" width="600" height="300"></canvas>
 
-    <h2>Top Topics (by time spent)</h2>
-    <canvas id="topicChart" width="400" height="200"></canvas>
+    <h2>Top 10 Topics (by time spent)</h2>
+    <canvas id="topicChart" width="600" height="400"></canvas>
 
     <h2>Highlights</h2>
     <div>

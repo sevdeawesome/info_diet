@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "John Aziz",
+      "content_type": "post",
+      "content": "Them: 'I am a Native American I DEMAND decolonisation! Americans are living on STOLEN LAND!' Their location: Bangladesh Their account: now deleted",
+      "topic": "decolonization",
+      "content_perspective": "critical",
+      "presentation_context": "neutral display",
+      "content_sentiment": -50,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

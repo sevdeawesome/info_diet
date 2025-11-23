@@ -1,0 +1,28 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "levelsio",
+      "content_type": "post",
+      "content": "Who do you actually want to win in the big AGI race, if you could choose?",
+      "topic": "AGI race",
+      "content_perspective": "neutral",
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": "Geoffrey Miller",
+      "content_type": "comment",
+      "content": "The only winner of the 'AGI race' will be the AGI itself. Anybody who thinks they'll 'own' or 'control' an AGI is utterly delusional.",
+      "topic": "AGI race",
+      "content_perspective": "skeptical",
+      "presentation_context": "neutral display",
+      "content_sentiment": -50,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

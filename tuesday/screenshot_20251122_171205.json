@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "levelso",
+      "content_type": "post",
+      "content": "Who do you actually want to win in the big AGI race, if you could choose?",
+      "topic": "AGI competition",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

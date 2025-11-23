@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": "The Beauty Of Middle Earth",
+      "content_type": "video",
+      "content": "Lord Of The Rings | The Shire | Ambience & Music | 3 Hours",
+      "topic": "Lord Of The Rings",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 100,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

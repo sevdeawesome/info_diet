@@ -1,0 +1,39 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": null,
+      "content_type": "article",
+      "content": "Marjorie Taylor Greene Announces Congressional Resignation for January ...",
+      "topic": "politics",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": null,
+      "content_type": "article",
+      "content": "U.S. Clarifies Leaked Ukraine Peace Plan Came from Russia",
+      "topic": "international relations",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": "mention of Russia"
+    },
+    {
+      "author": null,
+      "content_type": "article",
+      "content": "Trump and Mamdani Share Productive Oval Office Meeting on New York Challenges",
+      "topic": "politics",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 50,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

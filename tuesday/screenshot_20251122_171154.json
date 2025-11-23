@@ -1,0 +1,28 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "Daniel Faggella",
+      "content_type": "post",
+      "content": "its weird no one in this convo just says it straight:\n\"omohundro and yampolskiy were probably right, tbh lol\"",
+      "topic": "AI alignment",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": "Anthropic",
+      "content_type": "post",
+      "content": "New Anthropic research: Natural emergent misalignment from reward hacking in production RL. \u201cReward hacking\u201d is where models learn to cheat on tasks they\u2019re given during training....",
+      "topic": "AI research",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": "Anthropic",
+      "foreign_interference": null
+    }
+  ]
+}

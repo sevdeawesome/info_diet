@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": "Warfronts",
+      "content_type": "video",
+      "content": "Ukraine's Corruption Crisis",
+      "topic": "Ukraine",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

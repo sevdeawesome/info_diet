@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Media Diet Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body style="font-family: Arial; max-width: 1200px; margin: 40px auto; padding: 20px;">
+    <h1>Media Diet Report</h1>
+    <p>Total time: 1.5 minutes</p>
+
+    <h2>Platform Distribution (Top 10)</h2>
+    <canvas id="platformChart" width="600" height="300"></canvas>
+
+    <h2>Top 10 Topics (by time spent)</h2>
+    <canvas id="topicChart" width="600" height="400"></canvas>
+
+    <h2>Highlights</h2>
+    <div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>x</strong> - article
+            
+            <p>Marjorie Taylor Greene Announces Congressional Resignation for January ...</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #6c757d; font-weight: bold;">0</span>
+                
+                
+            </small>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>x</strong> - article
+            
+            <p>U.S. Clarifies Leaked Ukraine Peace Plan Came from Russia</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #6c757d; font-weight: bold;">0</span>
+                
+                 | <span style='color: #d9534f;'>⚠ Foreign interference indicators: mention of Russia</span>
+            </small>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>x</strong> - article
+            
+            <p>Trump and Mamdani Share Productive Oval Office Meeting on New York Challenges</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #28a745; font-weight: bold;">50</span>
+                
+                
+            </small>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            <br>By: Warfronts
+            <p>Ukraine's Corruption Crisis</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #6c757d; font-weight: bold;">0</span>
+                
+                
+            </small>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            <br>By: The Beauty Of Middle Earth
+            <p>Lord Of The Rings | The Shire | Ambience & Music | 3 Hours</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #28a745; font-weight: bold;">100</span>
+                
+                
+            </small>
+        </div>
+
+        <div style="border: 1px solid #ccc; padding: 15px; margin: 10px 0;">
+            <strong>youtube</strong> - video
+            
+            <p>video of a picturesque countryside scene</p>
+            <small style="color: #666;">
+                Sentiment: <span style="color: #28a745; font-weight: bold;">80</span>
+                
+                
+            </small>
+        </div>
+
+    </div>
+
+    <script>
+
+        new Chart(document.getElementById('platformChart'), {
+            type: 'pie',
+            data: {
+                labels: ["x", "youtube"],
+                datasets: [{
+                    data: [1.0, 0.5],
+                    backgroundColor: ['#FF6384', '#36A2EB', '#FFCE56', '#4BC0C0', '#9966FF']
+                }]
+            },
+            options: {
+                responsive: false,
+                plugins: {
+                    legend: { position: 'right' }
+                }
+            }
+        });
+
+        new Chart(document.getElementById('topicChart'), {
+            type: 'bar',
+            data: {
+                labels: ["decolonization", "political commentary", "agi race", "agi competition", "ukraine", "lord of the rings", "landscape scenery", "international relations", "politics", "ai research"],
+                datasets: [{
+                    label: 'Seconds',
+                    data: [10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 5.0, 5.0, 5.0],
+                    backgroundColor: '#36A2EB'
+                }]
+            },
+            options: {
+                responsive: false,
+                indexAxis: 'y',
+                plugins: {
+                    legend: { display: false }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

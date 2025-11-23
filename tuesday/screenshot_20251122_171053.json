@@ -1,0 +1,28 @@
+{
+  "is_media": true,
+  "platform": "x",
+  "content_items": [
+    {
+      "author": "Richard Hanania",
+      "content_type": "post",
+      "content": "Wow this looks very recent",
+      "topic": "political commentary",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 0,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    },
+    {
+      "author": "Eyal Yakoby",
+      "content_type": "post",
+      "content": "Matt Walsh: 'Thank God Nick Fuentes represents a dying ideology. He should be ashamed.'",
+      "topic": "political commentary",
+      "content_perspective": "critical",
+      "presentation_context": "neutral display",
+      "content_sentiment": -50,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "is_media": true,
+  "platform": "youtube",
+  "content_items": [
+    {
+      "author": null,
+      "content_type": "video",
+      "content": "video of a picturesque countryside scene",
+      "topic": "landscape scenery",
+      "content_perspective": null,
+      "presentation_context": "neutral display",
+      "content_sentiment": 80,
+      "content_beneficiary": null,
+      "foreign_interference": null
+    }
+  ]
+}
